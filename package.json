@@ -1,0 +1,15 @@
+{
+  "name": "sentinel-devstudio-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Sentinel DevStudio's PlayPulse agent: Release-watch over an 8-app portfolio: exhaustively pages newest 1- and 2-star reviews (token-chained, checkpointed/resumable), breaks complaints down by app version, and samples developer-reply coverage. Budget is page-based (1 credit/page, default cap 2,400 pages).",
+  "license": "MIT",
+  "scripts": {
+    "start": "node agent.mjs",
+    "dry-run": "node agent.mjs --dry-run"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
